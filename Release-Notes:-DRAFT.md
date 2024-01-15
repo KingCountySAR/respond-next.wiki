@@ -1,4 +1,5 @@
 # Release Notes XX/XX/XX [DRAFT]
+_This page is tracking items that have not been deployed yet._
 
 ## Summary
 ADD: Navigation Link.  
