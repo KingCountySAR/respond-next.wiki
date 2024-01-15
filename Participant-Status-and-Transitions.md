@@ -6,7 +6,7 @@ Participant Status indicates the participant's current status for a given Activi
 
 ## Participant Statuses
 **Standby** (active)  
-Participant intends to respond but is not actively responding.
+Participant intends to respond but is not currently responding.
 
 **Remote** (active)  
 Participant is actively participating in a remote capacity.
