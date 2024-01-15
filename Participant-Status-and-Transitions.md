@@ -4,6 +4,16 @@ Participant Status indicates the participant's current status for a given Activi
 
 ![image](https://github.com/KingCountySAR/respond-next/assets/11284884/2a0ef3ab-ccb8-4e5a-b052-89a2fbf688a9)
 
+The current functionality intends to track a participant through the statuses that would be applicable for producing the data required for the paper roster. In the future we also plan to implement some mission management functionalities; for example, tracking participant team assignments.
+
+**The expected flow would look something like this:**  
+[Standby] > SignedIn > Available > Demobilized > SignedOut
+
+From the timeline that is generated, we are able to parse roster data and automate database entry from Respond.
+
+_Roster View (In Development)_  
+![image](https://github.com/KingCountySAR/respond-next/assets/11284884/cae2ef54-9506-47b8-85c6-81c3c0bf66dd)
+
 ## Participant Statuses
 **Standby** (active)  
 Participant intends to respond but is not currently responding.
