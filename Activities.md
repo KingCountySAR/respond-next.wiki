@@ -8,7 +8,7 @@ The Mission Activity Type is used to manage recent, active and pending mission a
 ### Events
 The Event Activity Type is used the manage non-mission activities such as Training, Outreach, or Administrative activities. These activities appear in a separate list below the missions and typically have a narrower audience based on the default Responsible Agency: the organization that created the Event.
 
-## Finding An Activity
+# Finding An Activity
 
 Activities appear in "tiles" on the home page. The activity tile provides a high-level preview of the activity details including its name, the location, and the mission status. Certain additional information is contextual depending on the current state of the activity. For example, the start date/time will only appear if the mission is scheduled in the future. Missions that are active will have a "Status Updater" which provides one or more options for participants to sign in or otherwise change their status.
 
@@ -36,7 +36,7 @@ Activities that have a Map Id will show a Sartopo link in the bottom left corner
 ![image](https://github.com/KingCountySAR/respond-next/assets/11284884/82e174e7-e83e-436e-961e-c6dd197660ec)  
 Activities that have location coordinates will show a blue Google Maps navigation link in the bottom left corner.
 
-## Creating An Activity
+# Creating An Activity
 
 New activities can be created by clicking on the "New Mission" or "New Event" buttons on the home page. An activity can be created with as little as a Name and a Location. All activity details can be edited after the activity is saved.
 
@@ -73,4 +73,4 @@ When this setting is active participants will only be able to respond as "Standb
 **Run As Mock Mission**  
 At present, this setting will have some minor cosmetic impacts such as changing certain labels/verbiage. It is implemented in anticipation of additional mission-management functionality that may be applicable to certain types of training events.
 
-## Activity Page
+# Activity Page
