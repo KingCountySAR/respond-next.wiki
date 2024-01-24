@@ -1,9 +1,9 @@
 Activities are separated into two different categories: Missions and Events. At present the difference is mostly cosmetic, primarily affecting where the activity appears on the home page and the default visibility of the activity which is determined by it's Responsible Agency.
 
-## Missions
+# Missions
 The Mission Activity Type is used to manage recent, active and pending mission activities. These activities appear at the top of the page and are typically visible to all organizations based on the default Responsible Agency.
 
-## Events
+# Events
 The Event Activity Type is used the manage non-mission activities such as Training, Outreach, or Administrative activities. These activities appear in a separate list below the missions and typically have a narrower audience based on the default Responsible Agency: the organization that created the Event.
 
 # Finding An Activity
