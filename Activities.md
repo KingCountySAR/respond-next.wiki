@@ -19,7 +19,7 @@ The name of the mission or training activity.
 The command post or other meeting location associated with the activity. Locations can be selected from a drop-down list of [Saved Locations](https://github.com/KingCountySAR/respond-next/wiki/Saved-Locations) or created on the fly with as much or as little detail as is available.
 
 **Map Id**  
-This field will take any string value, but if a Sartopo Map Id is provided then a Sartopo shortcut will also appear on the activity on the home page.
+This field is intended for a Sartopo Map Id. When provided, a Sartopo shortcut will also appear on the activity on the home page.
 
 **State Number**  
 This field is for the official identifier of the mission or event.
