@@ -15,7 +15,7 @@ Activities appear in "tiles" on the home page. The activity tile provides a high
 ![image](https://github.com/KingCountySAR/respond-next/assets/11284884/440c0ded-4777-4d16-9f6c-7f935e71c0c6)
 
 **Activity Name**  
-The name of the Activity appears at the top of the tile and, when clicked, will navigate to the [Activity Page](#activity-page).
+The name of the Activity appears at the top of the tile and, when clicked, will navigate to the [Activity Dashboard](https://github.com/KingCountySAR/respond-next/wiki/Activity-Dashboard).
 
 **Activity Details**  
 A selection of Activity details is provided; some of the details are contextual to the Activity Status and will not always appear.
