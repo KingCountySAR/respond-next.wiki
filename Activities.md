@@ -1,5 +1,3 @@
-# Overview
-
 Activities are separated into two different categories: Missions and Events. At present the difference is mostly cosmetic, primarily affecting where the activity appears on the home page and the default visibility of the activity which is determined by it's Responsible Agency.
 
 ## Missions
