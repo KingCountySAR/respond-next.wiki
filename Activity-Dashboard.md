@@ -1,5 +1,5 @@
 # Activity Dashboard
-Clicking on any Mission or Event name will take you to a detail page where you can view the roster of everyone who has signed into the mission, view additional mission information, and access tools to edit a mission, or mark it as complete.
+Clicking on any Mission or Event name will take you to a dashboard page where you can view a list of everyone who has signed into the mission, view additional mission information, and access tools to edit a mission, or mark it as complete.
 
 The roster shows each responder’s name, the time of their most recent status change, and a color indicator of their current status; At present, green means they are currently signed in, not green means they are on standby or signed out.
 
