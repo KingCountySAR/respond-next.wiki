@@ -72,5 +72,3 @@ When this setting is active participants will only be able to respond as "Standb
 
 **Run As Mock Mission**  
 At present, this setting will have some minor cosmetic impacts such as changing certain labels/verbiage. It is implemented in anticipation of additional mission-management functionality that may be applicable to certain types of training events.
-
-# Activity Page
