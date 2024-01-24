@@ -1,5 +1,3 @@
-# Respond
-
 The Respond app is a Search & Rescue management tool used to coordinate and communicate with responders.
 
 Key Functionalities:
