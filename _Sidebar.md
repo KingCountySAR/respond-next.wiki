@@ -1,3 +1,3 @@
-[User Guide](https://github.com/KingCountySAR/respond-next/wiki/User-Guide-Home)
+[User Guide](https://github.com/KingCountySAR/respond-next/wiki/Respond-App-User-Guide)
 
 Developer Resources
