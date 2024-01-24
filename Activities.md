@@ -36,7 +36,7 @@ Activities that have a Map Id will show a Sartopo link in the bottom left corner
 ![image](https://github.com/KingCountySAR/respond-next/assets/11284884/82e174e7-e83e-436e-961e-c6dd197660ec)  
 Activities that have location coordinates will show a blue Google Maps navigation link in the bottom left corner.
 
-# Creating An Activity
+# Creating/Editing An Activity
 
 New activities can be created by clicking on the "New Mission" or "New Event" buttons on the home page. An activity can be created with as little as a Name and a Location. All activity details can be edited after the activity is saved.
 
