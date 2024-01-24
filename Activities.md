@@ -40,10 +40,10 @@ Activities that have location coordinates will show a blue Google Maps navigatio
 
 New activities can be created by clicking on the "New Mission" or "New Event" buttons on the home page. An activity can be created with as little as a Name and a Location. All activity details can be edited after the activity is saved.
 
-**Name** (required)  
+**Name** *(required)*  
 The name of the mission or training activity.
 
-**Location** (Required)  
+**Location** *(required)*  
 The command post or other meeting location associated with the activity. Locations can be selected from a drop-down list of [Saved Locations](https://github.com/KingCountySAR/respond-next/wiki/Saved-Locations) or created on the fly with as much or as little detail as is available.
 
 **Map Id**  
