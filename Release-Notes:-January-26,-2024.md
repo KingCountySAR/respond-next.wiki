@@ -1,6 +1,3 @@
-# Release Notes: January 26, 2024
-_This page is tracking items that have not been deployed yet._
-
 ## Summary
 ADD: Navigation Link.  
 ADD: Timeline Editing.  
