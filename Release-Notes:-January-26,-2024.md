@@ -1,4 +1,4 @@
-# Release Notes XX/XX/XX [DRAFT]
+# Release Notes: January 26, 2024
 _This page is tracking items that have not been deployed yet._
 
 ## Summary
@@ -50,4 +50,5 @@ By Default, editing only changes the location for that mission; but changes can 
 
 ![image](https://github.com/KingCountySAR/respond-next/assets/11284884/f293abe3-5f81-42ac-be34-31043b1f0ac5)
 
-![image](https://github.com/KingCountySAR/respond-next/assets/11284884/4927ac03-e3ab-4751-83f6-7f1be0c84590)
+![image](https://github.com/KingCountySAR/respond-next/assets/11284884/b07cdfc7-e75b-4f58-a315-d0e2e770295a)
+
