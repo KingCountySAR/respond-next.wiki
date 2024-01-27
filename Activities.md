@@ -42,7 +42,7 @@ New activities can be created by clicking on the "New Mission" or "New Event" bu
 The name of the mission or training activity.
 
 **Location** *(required)*  
-The command post or other meeting location associated with the activity. Locations can be selected from a drop-down list of [Saved Locations](https://github.com/KingCountySAR/respond-next/wiki/Locations#saved-locations) or created on the fly with as much or as little detail as is available.
+The command post or other meeting location associated with the activity. Locations can be selected from a drop-down list of [Saved Locations](https://github.com/KingCountySAR/respond-next/wiki/Locations) or created on the fly with as much or as little detail as is available.
 
 **Map Id**  
 This field is intended for a SarTopo Map Id. For example if the Map URL is http://sartopo.com/m/ABC12 then the Id is "ABC12". When provided, a SarTopo shortcut will also appear on the activity on the home page.
