@@ -1,5 +1,3 @@
-# Participant Status and Transitions
-
 Participant Status indicates the participant's current status for a given Activity. Status Transitions move the participant between statuses. Participants can change status using the Status Updater. The next expected transition is presented as the primary option; other allowed transitions, when available, are presented in a dropdown menu.
 
 ![image](https://github.com/KingCountySAR/respond-next/assets/11284884/2a0ef3ab-ccb8-4e5a-b052-89a2fbf688a9)
