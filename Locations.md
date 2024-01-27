@@ -11,6 +11,8 @@ There is an option when creating or updating an Activity Location to also create
 
 It is not always necessary to save changes for later. For example, if the coordinates for the meeting location are edited to point at an overflow lot instead of the usual trailhead parking lot -- that change will only be reflected for the current Activity. Similarly, if an Activity is taking place at a location that is a one-off, it does not need to be saved for future use.
 
+![image](https://github.com/KingCountySAR/respond-next/assets/11284884/84b4be93-b976-4e45-a69c-08b687390f15)
+
 # Saved Locations
 Frequently used locations can be saved for future use. Saved Locations are available to all Activities via the searchable Saved Location picker.
 
