@@ -1,7 +1,7 @@
 ## Summary
-ADD: Navigation app preference.
+ADD: Navigation app preference.  
 ADD: Print button on Roster view, opens a clean print view of the roster.  
-ADD: Export to CSV button on Roster view.
+ADD: Export to CSV button on Roster view.  
 FIX: Timeline entries could be created without a time.  
 FIX: Preferences race condition that caused the default values to show on first load.  
 
