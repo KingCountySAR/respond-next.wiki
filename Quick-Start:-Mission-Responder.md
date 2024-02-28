@@ -53,7 +53,7 @@ After confirming, the "My Activity" section will show that you are currently res
 
 ### When to Update Your Status
 
-There are a variety of [statuses)](https://github.com/KingCountySAR/respond-next/wiki/Participant-Status-and-Transitions) that you may need/want to report throughout a mission. The most common series of updates is:
+There are a variety of [statuses](https://github.com/KingCountySAR/respond-next/wiki/Participant-Status-and-Transitions) that you may need/want to report throughout a mission. The most common series of updates is:
 
 > Sign In > Arrive Base > Depart Base > Sign Out
 
