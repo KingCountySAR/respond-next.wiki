@@ -1,4 +1,4 @@
-The Respond App enables SAR Mission Responders to sign into a mission and report changes in their status. Mission Leadership uses this information to track resourcing and can also use the app to communicate details about the mission to the responders.
+The Respond app enables SAR Mission Responders to sign into a mission and report changes in their status. Mission Leadership uses this information to track resourcing and can also use the app to communicate details about the mission to the responders.
 
 ## Logging In
 
