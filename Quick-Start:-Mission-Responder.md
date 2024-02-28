@@ -27,6 +27,14 @@ At the top of the tile you will find the name (1) of the mission. The middle of 
 
 **Note that your organization may not appear in this list, but that does not mean you are not eligible to respond. Confirm with your unit leadership if you are unsure whether you are eligible to respond.*
 
+**SarTopo Link**  
+![image](https://github.com/KingCountySAR/respond-next/assets/11284884/4d545e67-ab48-4e57-bb03-c0a225b15836)  
+Activities that have a Map Id will show a SarTopo link in the bottom left corner. If you are on a mobile device [SarTopo links can be configured to open in the CalTopo App](https://github.com/KingCountySAR/respond-next/wiki/Troubleshooting:-Sartopo-Link).
+
+**Navigation Link**  
+![image](https://github.com/KingCountySAR/respond-next/assets/11284884/82e174e7-e83e-436e-961e-c6dd197660ec)  
+Activities that have location coordinates will show a blue navigation link in the bottom left corner.
+
 ### Status Updater
 
 The Status Updater is a button that shows the next status(es) that you can switch to. In cases where there may be more than one option, the most likely option is presented, and secondary options can be selected from a dropdown menu by clicking/tapping on the carat.
