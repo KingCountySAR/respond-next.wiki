@@ -4,6 +4,7 @@ ADD: Print button on Roster view, opens a clean print view of the roster.
 ADD: Export to CSV button on Roster view.  
 FIX: Timeline entries could be created without a time.  
 FIX: Preferences race condition that caused the default values to show on first load.  
+FIX: Midnight hour renders as 24:XX
 
 ## Navigation Preference
 There is a new preference for which navigation app. Current options are Google Maps, Apple Maps, and Waze.
