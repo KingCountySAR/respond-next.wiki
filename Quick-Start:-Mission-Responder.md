@@ -72,6 +72,19 @@ In order to keep a consistent timeline that we can compile into roster data, som
 
 When signing into a mission, you have the option to select "Standby". In some cases, this may be the only option available. For example, if the mission is scheduled in the future, or if the mission has been marked as "Standby Only" which we might do to get a headcount or otherwise provide visibility to a mission that is not active yet.
 
+### Report your Estimated Time of Arrival (ETA)
+
+When in "Standby" or "Responding" status you will have the option to report an ETA. Providing an ETA helps mission leadership with planning.
+
+![image](https://github.com/KingCountySAR/respond-next/assets/11284884/888c500e-877c-487b-aed5-54e3a8cb399d)
+
+Clicking "15", "30" or "60" will set your eta that many minutes out; or you can click on the clock icon to set a specific time.
+
+After you choose an ETA you have options to increase or decrease it; or clear it altogether.
+
+![image](https://github.com/KingCountySAR/respond-next/assets/11284884/aac658c6-374f-41de-9627-d2a480c38a50)
+
+
 ## Mission Page
 
 Clicking on the mission name will open the mission page which contains more information about the mission and who is responding. On mobile, this page is divided into three views: "Manage", "Roster", and "Briefing". If the mission is active, the Status Updater will also be present.
@@ -88,6 +101,6 @@ The Manage page has information about the mission and tools for mission leadersh
 
 ### Roster
 
-Roster shows a list of all responders. Clicking on a responder in this view opens a dialog with more details. From this view you can view and edit your status times, if needed.
+Roster shows a list of all responders. Clicking on a responder in this view opens a dialog with more details. From this view you can view and edit your status times or change your report driving miles, if needed.
 
 ![image](https://github.com/KingCountySAR/respond-next/assets/11284884/cd12f4f7-eca0-43a5-9d1e-2c0bcd8b154a)
