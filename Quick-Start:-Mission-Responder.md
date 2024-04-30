@@ -101,6 +101,6 @@ The Manage page has information about the mission and tools for mission leadersh
 
 ### Roster
 
-Roster shows a list of all responders. Clicking on a responder in this view opens a dialog with more details. From this view you can view and edit your status times or change your report driving miles, if needed.
+Roster shows a list of all responders. Clicking on a responder in this view opens a dialog with more details. From this view you can view and edit your status times or change your reported driving miles, if needed.
 
 ![image](https://github.com/KingCountySAR/respond-next/assets/11284884/cd12f4f7-eca0-43a5-9d1e-2c0bcd8b154a)
