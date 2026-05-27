@@ -6,6 +6,13 @@ Respond enables multiple organizations to coordinate mission response. Each orga
 
 The specific login process may vary by organization, so check with your leadership to find out what portal you should use to log in and which credentials you will need.
 
+## Preferences
+
+Respond enables you to customize certain features including the default activity tab in mobile view, the default navigation app, and ETA Presets. To access the preferences menu click on the Avatar in the upper right-hand corner of the page, then choose "Preferences."
+
+<img width="609" height="413" alt="image" src="https://github.com/user-attachments/assets/6bf6000d-b937-41d3-b122-4992b0d09a52" />
+
+
 ## Activities Page
 
 After logging in, the first page you will see is the [activities](https://github.com/KingCountySAR/respond-next/wiki/Activities) page. This is the homepage, and you can always navigate back to this view by clicking/tapping on your organization's name in the top left of the page.
@@ -43,9 +50,9 @@ The Status Updater is a button that shows the next status(es) that you can switc
 
 ### Sign In
 
-Click or tap on "SIGN IN" to sign into the mission. You will be presented with a dialog to confirm your status change and (optionally) update the effective time.
+Click or tap on "SIGN IN" to sign into the mission. You will be presented with a dialog to confirm your status change. If needed, you can modify the effective time. You can also report your ETA manually or with one of your presets.
 
-![image](https://github.com/KingCountySAR/respond-next/assets/11284884/4416803b-a4ed-413f-9a9e-f1360e705955)
+<img width="358" height="365" alt="image" src="https://github.com/user-attachments/assets/ca62b088-a708-4906-ad3c-72f28bfb01ac" />
 
 After confirming, the "My Activity" section will show that you are currently responding to the mission and the status updater will present the next status that you are most likely to report.
 
@@ -84,6 +91,7 @@ After you choose an ETA you have options to increase or decrease it; or clear it
 
 ![image](https://github.com/KingCountySAR/respond-next/assets/11284884/aac658c6-374f-41de-9627-d2a480c38a50)
 
+**Note:** The ETA Increment and Presets can be configured in Preferences.
 
 ## Mission Page
 
